@@ -1,4 +1,4 @@
-# Ahmad Ahsan
+# Muhammad Ahmad Ahsan
 
 ### `software engineering student` · `systems builder` · `math × computer science`
 
